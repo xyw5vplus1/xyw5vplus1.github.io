@@ -10,9 +10,9 @@ redirect_from:
 
 I am Yewei Xia (夏业伟). 
 
-I received the Ph.D. degree from Fudan University in June 2026, advised by Prof. [Shuigeng Zhou](https://scholar.google.com/citations?user=yAE-Av4AAAAJ&hl=zh-CN). Before that, I received my bachelor's degree from the Communication University of China in 2021. I also spent a wonderful year as a visiting student in the Machine Learning Department at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in 2024, under the guidance of Prof. [Kun Zhang](https://www.andrew.cmu.edu/user/kunz1/index.html). 
+I am a postdoctoral researcher in the Division of Computing and Mathematical Sciences, [Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)](https://mbzuai.ac.ae/), where I work with Prof. [Kun Zhang](https://www.andrew.cmu.edu/user/kunz1/index.html). I am also a member of the CMU/MBZUAI [Causal Learning and Reasoning (CLeaR)](https://www.cmu.edu/dietrich/causality/) group. Previously, I received the Ph.D. degree from Fudan University in June 2026, advised by Prof. [Shuigeng Zhou](https://scholar.google.com/citations?user=yAE-Av4AAAAJ&hl=zh-CN). Before that, I received my bachelor's degree from the Communication University of China in 2021. I also spent a year as a visiting student in the Machine Learning Department at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in 2024. 
 
-I am open to any opportunity for cooperation or discussion. If you are interested, feel free to contact me by [email](ywxia23@m.fudan.edu.cn). 
+I am open to any opportunity for cooperation or discussion. If you are interested, feel free to contact me by [email](Yewei.Xia@mbzuai.ac.ae). 
 
 
 **Research interests**
@@ -66,6 +66,7 @@ Conference Reviewer/Program Committee:
   * Annual Conference on Neural Information Processing Systems (NeurIPS)
   * International Conference on Learning Representations (ICLR)
   * ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)
+  * International World Wide Web Conference (WWW)
   * AAAI Conference on Artificial Intelligence (AAAI)
   * ACM International Conference on Multimedia (ACM MM)
 
