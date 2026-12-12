@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-locale                   : "Shanghai"
+locale                   : "Abu Dhabi"
 title                    : "Home"
 title_separator          : "-"
 name                     : &name Yewei Xia
@@ -83,10 +83,10 @@ author:
   name             : "Yewei Xia"
   avatar           : "colored photo.jpeg"
   bio              : 
-  location         : "Shanghai, China"
+  location         : "Abu Dhabi, UAE"
   employer         :
   googlescholar    : "https://scholar.google.com/citations?user=meWQHcgAAAAJ&hl=zh-CN"
-  email            : "ywxia23@.m.fudan.edu.cn"
+  email            : "Yewei.Xia@mbzuai.ac.ae"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -101,10 +101,10 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "https://www.linkedin.com/in/%E4%B8%9A%E4%BC%9F-%E5%A4%8F-9148512b0/"
   pinterest        :
   soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
+  stackoverflow    : 
   steam            :
   tumblr           :
   vine             :
